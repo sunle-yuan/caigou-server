@@ -1,0 +1,9 @@
+{
+  "name": "caigou-server",
+  "version": "1.0.0",
+  "description": "采购管家 - 后端同步服务",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
